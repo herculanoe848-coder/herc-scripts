@@ -1,6 +1,6 @@
 {
   "source": "https://store.steampowered.com/api/featuredcategories/?cc=br&l=brazilian",
-  "updated_at": "2026-11-28T19:12:44.214139+00:00",
+  "updated_at": "2026-11-28T22:00:02.734087+00:00",
   "count": 35,
   "deals": [
     {
@@ -46,6 +46,20 @@
       "discountExpiration": 1796666400
     },
     {
+      "dealID": "steam-1086940",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Baldur's Gate 3",
+      "salePrice": 139.99,
+      "normalPrice": 199.99,
+      "savings": 30,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
+      "dealURL": "https://store.steampowered.com/app/1086940/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796061600
+    },
+    {
       "dealID": "steam-2138330",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
@@ -72,20 +86,6 @@
       "dealURL": "https://store.steampowered.com/app/2947440/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796839200
-    },
-    {
-      "dealID": "steam-1086940",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Baldur's Gate 3",
-      "salePrice": 139.99,
-      "normalPrice": 199.99,
-      "savings": 30,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-      "dealURL": "https://store.steampowered.com/app/1086940/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796061600
     },
     {
       "dealID": "steam-1426210",
@@ -116,18 +116,18 @@
       "discountExpiration": 1796148000
     },
     {
-      "dealID": "steam-2215430",
+      "dealID": "steam-3768760",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
-      "title": "Ghost of Tsushima VERSÃO DO DIRETOR",
-      "salePrice": 124.95,
-      "normalPrice": 249.9,
+      "title": "007 First Light",
+      "salePrice": 149.5,
+      "normalPrice": 299.0,
       "savings": 50,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-      "dealURL": "https://store.steampowered.com/app/2215430/?l=brazilian&cc=br",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795703859",
+      "dealURL": "https://store.steampowered.com/app/3768760/?l=brazilian&cc=br",
       "currency": "BRL",
-      "discountExpiration": 1796148000
+      "discountExpiration": 1796666400
     },
     {
       "dealID": "steam-1222140",
@@ -186,6 +186,34 @@
       "discountExpiration": 1796234400
     },
     {
+      "dealID": "steam-5534530",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Cat Fight",
+      "salePrice": 36.36,
+      "normalPrice": 48.49,
+      "savings": 25,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534530/2c59ddb2cc8ec413585e16b11e8ccf7bcd763db3/header.jpg?t=1795892512",
+      "dealURL": "https://store.steampowered.com/app/5534530/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796493651
+    },
+    {
+      "dealID": "steam-4259950",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "ANU: Tablets of Thoth",
+      "salePrice": 40.79,
+      "normalPrice": 67.99,
+      "savings": 40,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259950/78909e8081965b66b0cf1df22b42a16efcb0b67f/header.jpg?t=1795892413",
+      "dealURL": "https://store.steampowered.com/app/4259950/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796493611
+    },
+    {
       "dealID": "steam-5389830",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
@@ -240,6 +268,20 @@
       "dealURL": "https://store.steampowered.com/app/5342570/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796493659
+    },
+    {
+      "dealID": "steam-3582480",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "GoopUpClassic",
+      "salePrice": 5.24,
+      "normalPrice": 7.49,
+      "savings": 30,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3582480/ea6aca3fc92ed1d290bbe90e2e198b40969b1db8/header.jpg?t=1795891265",
+      "dealURL": "https://store.steampowered.com/app/3582480/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797098403
     },
     {
       "dealID": "steam-1651240",
@@ -324,6 +366,20 @@
       "dealURL": "https://store.steampowered.com/app/5588250/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1797098404
+    },
+    {
+      "dealID": "steam-5590510",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "AntiClimatic",
+      "salePrice": 23.36,
+      "normalPrice": 27.49,
+      "savings": 15,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590510/f2e5680db0b611547a0a855bfd9c35ec9ae7e0fa/header.jpg?t=1795867690",
+      "dealURL": "https://store.steampowered.com/app/5590510/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796493605
     },
     {
       "dealID": "steam-4733430",
@@ -436,62 +492,6 @@
       "dealURL": "https://store.steampowered.com/app/5545050/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796493651
-    },
-    {
-      "dealID": "steam-5568040",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Deep Clean",
-      "salePrice": 24.74,
-      "normalPrice": 27.49,
-      "savings": 10,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568040/e9e3222e58f9845e6f48d950523eaa9ec5790e1f/header.jpg?t=1795852497",
-      "dealURL": "https://store.steampowered.com/app/5568040/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796407219
-    },
-    {
-      "dealID": "steam-4213770",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "孤狼之春",
-      "salePrice": 4.53,
-      "normalPrice": 7.55,
-      "savings": 40,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4213770/f5165d14ca736e659230a7cfef103cf4b9220b35/header.jpg?t=1795844138",
-      "dealURL": "https://store.steampowered.com/app/4213770/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797012028
-    },
-    {
-      "dealID": "steam-5559520",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Fished Out",
-      "salePrice": 27.19,
-      "normalPrice": 33.99,
-      "savings": 20,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559520/f93ad80c6afc9fa9987fcc19edb47b7fc7519a0a/header.jpg?t=1795843657",
-      "dealURL": "https://store.steampowered.com/app/5559520/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796407236
-    },
-    {
-      "dealID": "steam-5489160",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "魔塔-织梦",
-      "salePrice": 14.39,
-      "normalPrice": 17.99,
-      "savings": 20,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489160/e93bc7e5d682a7028a386884c6d76b8cf13b0652/header.jpg?t=1795843529",
-      "dealURL": "https://store.steampowered.com/app/5489160/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796407227
     }
   ]
 }
