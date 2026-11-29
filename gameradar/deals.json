@@ -1,7 +1,7 @@
 {
   "source": "https://store.steampowered.com/api/featuredcategories/?cc=br&l=brazilian",
-  "updated_at": "2026-11-28T22:00:02.734087+00:00",
-  "count": 35,
+  "updated_at": "2026-11-29T01:31:52.215622+00:00",
+  "count": 34,
   "deals": [
     {
       "dealID": "steam-1174180",
@@ -46,18 +46,18 @@
       "discountExpiration": 1796666400
     },
     {
-      "dealID": "steam-1086940",
+      "dealID": "steam-1426210",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
-      "title": "Baldur's Gate 3",
-      "salePrice": 139.99,
-      "normalPrice": 199.99,
-      "savings": 30,
+      "title": "It Takes Two",
+      "salePrice": 39.8,
+      "normalPrice": 199.0,
+      "savings": 80,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-      "dealURL": "https://store.steampowered.com/app/1086940/?l=brazilian&cc=br",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_brazilian.jpg?t=1777395376",
+      "dealURL": "https://store.steampowered.com/app/1426210/?l=brazilian&cc=br",
       "currency": "BRL",
-      "discountExpiration": 1796061600
+      "discountExpiration": 1796320800
     },
     {
       "dealID": "steam-2138330",
@@ -74,6 +74,20 @@
       "discountExpiration": 1796950800
     },
     {
+      "dealID": "steam-1086940",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Baldur's Gate 3",
+      "salePrice": 139.99,
+      "normalPrice": 199.99,
+      "savings": 30,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
+      "dealURL": "https://store.steampowered.com/app/1086940/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796061600
+    },
+    {
       "dealID": "steam-2947440",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
@@ -88,46 +102,18 @@
       "discountExpiration": 1796839200
     },
     {
-      "dealID": "steam-1426210",
+      "dealID": "steam-2215430",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
-      "title": "It Takes Two",
-      "salePrice": 39.8,
-      "normalPrice": 199.0,
-      "savings": 80,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_brazilian.jpg?t=1777395376",
-      "dealURL": "https://store.steampowered.com/app/1426210/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796320800
-    },
-    {
-      "dealID": "steam-1593500",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "God of War",
-      "salePrice": 79.96,
-      "normalPrice": 199.9,
-      "savings": 60,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
-      "dealURL": "https://store.steampowered.com/app/1593500/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796148000
-    },
-    {
-      "dealID": "steam-3768760",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "007 First Light",
-      "salePrice": 149.5,
-      "normalPrice": 299.0,
+      "title": "Ghost of Tsushima VERSÃO DO DIRETOR",
+      "salePrice": 124.95,
+      "normalPrice": 249.9,
       "savings": 50,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795703859",
-      "dealURL": "https://store.steampowered.com/app/3768760/?l=brazilian&cc=br",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "dealURL": "https://store.steampowered.com/app/2215430/?l=brazilian&cc=br",
       "currency": "BRL",
-      "discountExpiration": 1796666400
+      "discountExpiration": 1796148000
     },
     {
       "dealID": "steam-1222140",
@@ -142,6 +128,20 @@
       "dealURL": "https://store.steampowered.com/app/1222140/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796061600
+    },
+    {
+      "dealID": "steam-1593500",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "God of War",
+      "salePrice": 79.96,
+      "normalPrice": 199.9,
+      "savings": 60,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+      "dealURL": "https://store.steampowered.com/app/1593500/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796148000
     },
     {
       "dealID": "steam-4080220",
@@ -184,6 +184,34 @@
       "dealURL": "https://store.steampowered.com/app/1172620/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796234400
+    },
+    {
+      "dealID": "steam-4514390",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Singulost",
+      "salePrice": 8.79,
+      "normalPrice": 10.99,
+      "savings": 20,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4514390/9a345a13991ac6760a2e879134fd2f14a4eee2d6/header.jpg?t=1795905650",
+      "dealURL": "https://store.steampowered.com/app/4514390/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796493649
+    },
+    {
+      "dealID": "steam-5505710",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Little Bastion — A Tiny Kingdom That Defends Your Desktop",
+      "salePrice": 14.39,
+      "normalPrice": 17.99,
+      "savings": 20,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5505710/22eaefb8a34b1788186e3fdd3897a38fbcd5dce3/header.jpg?t=1795893213",
+      "dealURL": "https://store.steampowered.com/app/5505710/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797098432
     },
     {
       "dealID": "steam-5534530",
@@ -450,48 +478,6 @@
       "dealURL": "https://store.steampowered.com/app/5356280/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796493659
-    },
-    {
-      "dealID": "steam-5375420",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "환생 투자왕",
-      "salePrice": 27.89,
-      "normalPrice": 30.99,
-      "savings": 10,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375420/5f531345533a41e5f47c750c132753daa8754153/header.jpg?t=1795854277",
-      "dealURL": "https://store.steampowered.com/app/5375420/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796493636
-    },
-    {
-      "dealID": "steam-5428780",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Dusty Relics",
-      "salePrice": 17.09,
-      "normalPrice": 18.99,
-      "savings": 10,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428780/73c3a36265cb3ddba4f95047a76cb25c6099a2c3/header.jpg?t=1795854076",
-      "dealURL": "https://store.steampowered.com/app/5428780/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796493615
-    },
-    {
-      "dealID": "steam-5545050",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "CLT Supermarket",
-      "salePrice": 16.14,
-      "normalPrice": 17.94,
-      "savings": 10,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545050/5b83b36a9bbc82e9df48bbb05748ab34a501fdbd/header.jpg?t=1795853155",
-      "dealURL": "https://store.steampowered.com/app/5545050/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796493651
     }
   ]
 }
