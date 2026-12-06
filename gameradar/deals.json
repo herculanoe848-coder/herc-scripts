@@ -1,7 +1,7 @@
 {
   "source": "https://store.steampowered.com/api/featuredcategories/?cc=br&l=brazilian",
-  "updated_at": "2026-12-05T18:05:02.028712+00:00",
-  "count": 29,
+  "updated_at": "2026-12-06T00:10:18.137610+00:00",
+  "count": 30,
   "deals": [
     {
       "dealID": "steam-1174180",
@@ -16,20 +16,6 @@
       "dealURL": "https://store.steampowered.com/app/1174180/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796666400
-    },
-    {
-      "dealID": "steam-3764200",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Resident Evil Requiem",
-      "salePrice": 170.43,
-      "normalPrice": 299.0,
-      "savings": 43,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-      "dealURL": "https://store.steampowered.com/app/3764200/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797530400
     },
     {
       "dealID": "steam-3240220",
@@ -60,58 +46,16 @@
       "discountExpiration": 1796950800
     },
     {
-      "dealID": "steam-5275590",
+      "dealID": "steam-3764200",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
-      "title": "Dirt Town",
-      "salePrice": 63.99,
-      "normalPrice": 79.99,
-      "savings": 20,
+      "title": "Resident Evil Requiem",
+      "salePrice": 170.43,
+      "normalPrice": 299.0,
+      "savings": 43,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "dealURL": "https://store.steampowered.com/app/5275590/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797616835
-    },
-    {
-      "dealID": "steam-2138330",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Cyberpunk 2077: Phantom Liberty",
-      "salePrice": 59.99,
-      "normalPrice": 99.99,
-      "savings": 40,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
-      "dealURL": "https://store.steampowered.com/app/2138330/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1796950800
-    },
-    {
-      "dealID": "steam-3357650",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "PRAGMATA",
-      "salePrice": 170.94,
-      "normalPrice": 259.0,
-      "savings": 34,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-      "dealURL": "https://store.steampowered.com/app/3357650/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797530400
-    },
-    {
-      "dealID": "steam-2050650",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Resident Evil 4",
-      "salePrice": 42.25,
-      "normalPrice": 169.0,
-      "savings": 75,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
-      "dealURL": "https://store.steampowered.com/app/2050650/?l=brazilian&cc=br",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+      "dealURL": "https://store.steampowered.com/app/3764200/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1797530400
     },
@@ -130,6 +74,20 @@
       "discountExpiration": 1796666400
     },
     {
+      "dealID": "steam-5275590",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Dirt Town",
+      "salePrice": 63.99,
+      "normalPrice": 79.99,
+      "savings": 20,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "dealURL": "https://store.steampowered.com/app/5275590/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797616835
+    },
+    {
       "dealID": "steam-2947440",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
@@ -142,6 +100,48 @@
       "dealURL": "https://store.steampowered.com/app/2947440/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1796839200
+    },
+    {
+      "dealID": "steam-2138330",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "salePrice": 59.99,
+      "normalPrice": 99.99,
+      "savings": 40,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
+      "dealURL": "https://store.steampowered.com/app/2138330/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796950800
+    },
+    {
+      "dealID": "steam-2050650",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Resident Evil 4",
+      "salePrice": 42.25,
+      "normalPrice": 169.0,
+      "savings": 75,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+      "dealURL": "https://store.steampowered.com/app/2050650/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797530400
+    },
+    {
+      "dealID": "steam-2001120",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Split Fiction",
+      "salePrice": 119.4,
+      "normalPrice": 199.0,
+      "savings": 40,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+      "dealURL": "https://store.steampowered.com/app/2001120/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1796666400
     },
     {
       "dealID": "steam-32470",
@@ -170,6 +170,48 @@
       "dealURL": "https://store.steampowered.com/app/4080220/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1797357600
+    },
+    {
+      "dealID": "steam-5590880",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Gop-Stop Increment: Defend the Block",
+      "salePrice": 2.27,
+      "normalPrice": 3.79,
+      "savings": 40,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590880/9ab28aaaa987f4da94f2ee85fecf8dd3a740e4f5/header.jpg?t=1796497210",
+      "dealURL": "https://store.steampowered.com/app/5590880/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797703209
+    },
+    {
+      "dealID": "steam-5615060",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Cartel Cargo Simulator: Open World Tycoon",
+      "salePrice": 20.39,
+      "normalPrice": 33.99,
+      "savings": 40,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615060/4e4b338ec4b494388e6ef0f2ed30815848ba3ea7/header.jpg?t=1796496812",
+      "dealURL": "https://store.steampowered.com/app/5615060/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797098431
+    },
+    {
+      "dealID": "steam-5470960",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "H-1B, Be Mine",
+      "salePrice": 14.69,
+      "normalPrice": 24.49,
+      "savings": 40,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470960/e761c1e5b6ab5637aafd7fefea1254c4b9c20c0b/header.jpg?t=1796495098",
+      "dealURL": "https://store.steampowered.com/app/5470960/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797703256
     },
     {
       "dealID": "steam-5546050",
@@ -208,7 +250,7 @@
       "normalPrice": 49.99,
       "savings": 10,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419080/9e468a5e5e90ac7b03d44a036d28122a4998a7ed/header.jpg?t=1796491123",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419080/9e468a5e5e90ac7b03d44a036d28122a4998a7ed/header.jpg?t=1796510507",
       "dealURL": "https://store.steampowered.com/app/3419080/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1797703215
@@ -312,6 +354,20 @@
       "discountExpiration": 1797703202
     },
     {
+      "dealID": "steam-4882300",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "ChannelVR",
+      "salePrice": 47.99,
+      "normalPrice": 63.99,
+      "savings": 25,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882300/7fbabaae90590765d16b2c84bdab2135a9bb5fe2/header.jpg?t=1796469597",
+      "dealURL": "https://store.steampowered.com/app/4882300/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797703255
+    },
+    {
       "dealID": "steam-5558520",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
@@ -320,7 +376,7 @@
       "normalPrice": 33.99,
       "savings": 20,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558520/9415b265b91efeef8cebb2f0d9fc6e770d233b16/header.jpg?t=1796465898",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558520/9415b265b91efeef8cebb2f0d9fc6e770d233b16/header.jpg?t=1796501929",
       "dealURL": "https://store.steampowered.com/app/5558520/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1797703217
@@ -340,6 +396,20 @@
       "discountExpiration": 1797703205
     },
     {
+      "dealID": "steam-4650180",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "SHADOW LINK～Two Of Me～",
+      "salePrice": 10.66,
+      "normalPrice": 11.85,
+      "savings": 10,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650180/81f2487bcb942a2ff1bcc6ec0ff569915bc90ef5/header.jpg?t=1796460856",
+      "dealURL": "https://store.steampowered.com/app/4650180/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1797703215
+    },
+    {
       "dealID": "steam-5002300",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
@@ -352,62 +422,6 @@
       "dealURL": "https://store.steampowered.com/app/5002300/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1797703220
-    },
-    {
-      "dealID": "steam-5523110",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Elya",
-      "salePrice": 10.79,
-      "normalPrice": 17.99,
-      "savings": 40,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523110/ad84bf77bf4bb9fd0b09dfd9bfd2d4abf20af822/header.jpg?t=1796444768",
-      "dealURL": "https://store.steampowered.com/app/5523110/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797616806
-    },
-    {
-      "dealID": "steam-5612110",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Night of the Yokai",
-      "salePrice": 17.19,
-      "normalPrice": 21.49,
-      "savings": 20,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612110/3cec7e451967fc9c507224b840e33222657eeb5a/header.jpg?t=1796443582",
-      "dealURL": "https://store.steampowered.com/app/5612110/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797012021
-    },
-    {
-      "dealID": "steam-4826880",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Plunderfall",
-      "salePrice": 14.39,
-      "normalPrice": 17.99,
-      "savings": 20,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826880/8bd02edd7091316ab1b02c66ae0434b4dc2814f0/header.jpg?t=1796443577",
-      "dealURL": "https://store.steampowered.com/app/4826880/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797012016
-    },
-    {
-      "dealID": "steam-4459420",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Moonlight Cornelia",
-      "salePrice": 49.49,
-      "normalPrice": 54.99,
-      "savings": 10,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459420/38bbd12365cc82ea49b7773df640103b88273722/header.jpg?t=1796485491",
-      "dealURL": "https://store.steampowered.com/app/4459420/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1797616847
     }
   ]
 }
