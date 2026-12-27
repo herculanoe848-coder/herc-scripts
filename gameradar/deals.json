@@ -1,6 +1,6 @@
 {
   "source": "https://store.steampowered.com/api/featuredcategories/?cc=br&l=brazilian",
-  "updated_at": "2026-12-27T05:52:51.624634+00:00",
+  "updated_at": "2026-12-27T13:27:45.927183+00:00",
   "count": 31,
   "deals": [
     {
@@ -14,6 +14,20 @@
       "dealRating": 0,
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "dealURL": "https://store.steampowered.com/app/1174180/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1799085600
+    },
+    {
+      "dealID": "steam-3240220",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Grand Theft Auto V Enhanced",
+      "salePrice": 74.95,
+      "normalPrice": 149.9,
+      "savings": 50,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "dealURL": "https://store.steampowered.com/app/3240220/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1799085600
     },
@@ -46,16 +60,16 @@
       "discountExpiration": 1799085600
     },
     {
-      "dealID": "steam-3240220",
+      "dealID": "steam-1426210",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
-      "title": "Grand Theft Auto V Enhanced",
-      "salePrice": 74.95,
-      "normalPrice": 149.9,
-      "savings": 50,
+      "title": "It Takes Two",
+      "salePrice": 39.8,
+      "normalPrice": 199.0,
+      "savings": 80,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-      "dealURL": "https://store.steampowered.com/app/3240220/?l=brazilian&cc=br",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_brazilian.jpg?t=1796999535",
+      "dealURL": "https://store.steampowered.com/app/1426210/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1799085600
     },
@@ -74,34 +88,6 @@
       "discountExpiration": 1799085600
     },
     {
-      "dealID": "steam-1426210",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "It Takes Two",
-      "salePrice": 39.8,
-      "normalPrice": 199.0,
-      "savings": 80,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_brazilian.jpg?t=1796999535",
-      "dealURL": "https://store.steampowered.com/app/1426210/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1799085600
-    },
-    {
-      "dealID": "steam-1326470",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Sons Of The Forest",
-      "salePrice": 24.02,
-      "normalPrice": 88.99,
-      "savings": 73,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-      "dealURL": "https://store.steampowered.com/app/1326470/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1799085600
-    },
-    {
       "dealID": "steam-1817070",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
@@ -112,6 +98,20 @@
       "dealRating": 0,
       "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
       "dealURL": "https://store.steampowered.com/app/1817070/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1799085600
+    },
+    {
+      "dealID": "steam-990080",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Hogwarts Legacy",
+      "salePrice": 24.99,
+      "normalPrice": 249.99,
+      "savings": 90,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+      "dealURL": "https://store.steampowered.com/app/990080/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1799085600
     },
@@ -144,18 +144,60 @@
       "discountExpiration": 1799085600
     },
     {
-      "dealID": "steam-1172620",
+      "dealID": "steam-5795260",
       "storeID": "steam",
       "storeName": "Steam (Brasil)",
-      "title": "Sea of Thieves: 2026 Edition",
-      "salePrice": 27.49,
-      "normalPrice": 109.99,
-      "savings": 75,
+      "title": "Desmanche esta ilha!",
+      "salePrice": 9.89,
+      "normalPrice": 10.99,
+      "savings": 10,
       "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
-      "dealURL": "https://store.steampowered.com/app/1172620/?l=brazilian&cc=br",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795260/68e06cfbd154833bb49cb3baf236f383c6d41b24/header_brazilian.jpg?t=1798358520",
+      "dealURL": "https://store.steampowered.com/app/5795260/?l=brazilian&cc=br",
       "currency": "BRL",
-      "discountExpiration": 1799085600
+      "discountExpiration": 1799604058
+    },
+    {
+      "dealID": "steam-5811120",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "NEONOVA Puzzle: Yellow",
+      "salePrice": 6.59,
+      "normalPrice": 10.99,
+      "savings": 40,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811120/68603a01924d89f94f73c6211deadc37c4c9cf8b/header.jpg?t=1798358453",
+      "dealURL": "https://store.steampowered.com/app/5811120/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1799604052
+    },
+    {
+      "dealID": "steam-5647400",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "Glitch: Living Patch",
+      "salePrice": 23.24,
+      "normalPrice": 30.99,
+      "savings": 25,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647400/a32399a205bd658090c126f74d84ffa37772bf52/header.jpg?t=1798358447",
+      "dealURL": "https://store.steampowered.com/app/5647400/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1799258446
+    },
+    {
+      "dealID": "steam-5445570",
+      "storeID": "steam",
+      "storeName": "Steam (Brasil)",
+      "title": "The Hardest Game Ever",
+      "salePrice": 13.04,
+      "normalPrice": 14.49,
+      "savings": 10,
+      "dealRating": 0,
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445570/49f8f73b8224a803638e631d4c67bda801d5f32f/header.jpg?t=1798353959",
+      "dealURL": "https://store.steampowered.com/app/5445570/?l=brazilian&cc=br",
+      "currency": "BRL",
+      "discountExpiration": 1798912858
     },
     {
       "dealID": "steam-3127090",
@@ -394,48 +436,6 @@
       "dealURL": "https://store.steampowered.com/app/5309380/?l=brazilian&cc=br",
       "currency": "BRL",
       "discountExpiration": 1798912852
-    },
-    {
-      "dealID": "steam-5823570",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Survival Tidy Up",
-      "salePrice": 14.96,
-      "normalPrice": 17.6,
-      "savings": 15,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823570/3c11dbb920c6ac0e8d56ea13cc43e37185033762/header.jpg?t=1798296778",
-      "dealURL": "https://store.steampowered.com/app/5823570/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1798912857
-    },
-    {
-      "dealID": "steam-5066730",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Look Again",
-      "salePrice": 16.19,
-      "normalPrice": 17.99,
-      "savings": 10,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066730/4e066230f2606f32684262b58de35689cd86497c/header.jpg?t=1798292895",
-      "dealURL": "https://store.steampowered.com/app/5066730/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1798912814
-    },
-    {
-      "dealID": "steam-5772680",
-      "storeID": "steam",
-      "storeName": "Steam (Brasil)",
-      "title": "Diecast Collector: Tidy Up",
-      "salePrice": 17.19,
-      "normalPrice": 21.49,
-      "savings": 20,
-      "dealRating": 0,
-      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772680/f4a1b8e7b1c497a237f80940dfe4e8cef29d91d4/header.jpg?t=1798291906",
-      "dealURL": "https://store.steampowered.com/app/5772680/?l=brazilian&cc=br",
-      "currency": "BRL",
-      "discountExpiration": 1799517645
     }
   ]
 }
